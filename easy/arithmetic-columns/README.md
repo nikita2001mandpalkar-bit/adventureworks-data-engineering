@@ -1,0 +1,13 @@
+# Arithmetic Columns
+
+**Difficulty:** Easy · **Topics:** SQL Fundamentals  
+**Problem:** [leetdata.ai/problems/arithmetic-columns](https://leetdata.ai/problems/arithmetic-columns)
+
+## Solutions
+
+- [SQL](solution.sql)
+- [pandas](solution_pandas.py)
+- [PySpark](solution_pyspark.py)
+
+---
+Synced by [LeetData Sync](https://leetdata.ai) when the solution was Accepted.
