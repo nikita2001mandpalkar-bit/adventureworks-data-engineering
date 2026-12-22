@@ -6,10 +6,11 @@ Azure Data Engineering pipeline practice
 
 Accepted solutions from [leetdata.ai](https://leetdata.ai), the data engineering practice platform, synced automatically by LeetData Sync.
 
-**38 problems solved** · Easy 28 · Medium 9 · Hard 1
+**39 problems solved** · Easy 29 · Medium 9 · Hard 1
 
 | Problem | Difficulty | Solutions | Solved |
 |---|---|---|---|
+| [Null-Safe Aggregation](easy/null-safe-aggregation) | Easy | [SQL](easy/null-safe-aggregation/solution.sql) | 2026-12-22 |
 | [Sum by Region](easy/sum-by-region) | Easy | [SQL](easy/sum-by-region/solution.sql) · [PySpark](easy/sum-by-region/solution_pyspark.py) | 2026-12-22 |
 | [Days Since Last Activity](medium/days-since-last-activity) | Medium | [SQL](medium/days-since-last-activity/solution.sql) · [PySpark](medium/days-since-last-activity/solution_pyspark.py) | 2026-12-22 |
 | [Replace Values](medium/replace-values) | Medium | [SQL](medium/replace-values/solution.sql) · [PySpark](medium/replace-values/solution_pyspark.py) | 2026-12-22 |
