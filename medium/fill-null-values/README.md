@@ -6,6 +6,7 @@
 ## Solutions
 
 - [SQL](solution.sql)
+- [pandas](solution_pandas.py)
 
 ---
 Synced by [LeetData Sync](https://leetdata.ai) when the solution was Accepted.
