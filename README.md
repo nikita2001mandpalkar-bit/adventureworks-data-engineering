@@ -10,7 +10,7 @@ Accepted solutions from [leetdata.ai](https://leetdata.ai), the data engineering
 
 | Problem | Difficulty | Solutions | Solved |
 |---|---|---|---|
-| [Bool Flags to Categories](easy/bool-flags-to-categories) | Easy | [SQL](easy/bool-flags-to-categories/solution.sql) | 2026-12-22 |
+| [Bool Flags to Categories](easy/bool-flags-to-categories) | Easy | [SQL](easy/bool-flags-to-categories/solution.sql) · [PySpark](easy/bool-flags-to-categories/solution_pyspark.py) | 2026-12-22 |
 | [Null-Safe Aggregation](easy/null-safe-aggregation) | Easy | [SQL](easy/null-safe-aggregation/solution.sql) · [PySpark](easy/null-safe-aggregation/solution_pyspark.py) | 2026-12-22 |
 | [Sum by Region](easy/sum-by-region) | Easy | [SQL](easy/sum-by-region/solution.sql) · [PySpark](easy/sum-by-region/solution_pyspark.py) | 2026-12-22 |
 | [Days Since Last Activity](medium/days-since-last-activity) | Medium | [SQL](medium/days-since-last-activity/solution.sql) · [PySpark](medium/days-since-last-activity/solution_pyspark.py) | 2026-12-22 |
