@@ -10,7 +10,7 @@ Accepted solutions from [leetdata.ai](https://leetdata.ai), the data engineering
 
 | Problem | Difficulty | Solutions | Solved |
 |---|---|---|---|
-| [Fill Null Values](medium/fill-null-values) | Medium | [SQL](medium/fill-null-values/solution.sql) · [pandas](medium/fill-null-values/solution_pandas.py) | 2026-12-22 |
+| [Fill Null Values](medium/fill-null-values) | Medium | [SQL](medium/fill-null-values/solution.sql) · [pandas](medium/fill-null-values/solution_pandas.py) · [PySpark](medium/fill-null-values/solution_pyspark.py) | 2026-12-22 |
 | [Handle Missing Data](medium/handle-missing-data) | Medium | [SQL](medium/handle-missing-data/solution.sql) · [pandas](medium/handle-missing-data/solution_pandas.py) · [PySpark](medium/handle-missing-data/solution_pyspark.py) | 2026-12-22 |
 | [Event Duration](medium/event-duration) | Medium | [SQL](medium/event-duration/solution.sql) · [pandas](medium/event-duration/solution_pandas.py) | 2026-12-17 |
 | [Weekly Engagement Tiers](easy/weekly-engagement-tiers) | Easy | [SQL](easy/weekly-engagement-tiers/solution.sql) · [pandas](easy/weekly-engagement-tiers/solution_pandas.py) · [PySpark](easy/weekly-engagement-tiers/solution_pyspark.py) | 2026-12-14 |
