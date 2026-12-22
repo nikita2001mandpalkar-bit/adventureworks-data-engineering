@@ -10,7 +10,7 @@ Accepted solutions from [leetdata.ai](https://leetdata.ai), the data engineering
 
 | Problem | Difficulty | Solutions | Solved |
 |---|---|---|---|
-| [Sum by Region](easy/sum-by-region) | Easy | [SQL](easy/sum-by-region/solution.sql) | 2026-12-22 |
+| [Sum by Region](easy/sum-by-region) | Easy | [SQL](easy/sum-by-region/solution.sql) · [PySpark](easy/sum-by-region/solution_pyspark.py) | 2026-12-22 |
 | [Days Since Last Activity](medium/days-since-last-activity) | Medium | [SQL](medium/days-since-last-activity/solution.sql) · [PySpark](medium/days-since-last-activity/solution_pyspark.py) | 2026-12-22 |
 | [Replace Values](medium/replace-values) | Medium | [SQL](medium/replace-values/solution.sql) · [PySpark](medium/replace-values/solution_pyspark.py) | 2026-12-22 |
 | [Validate Data Quality](medium/validate-data-quality) | Medium | [SQL](medium/validate-data-quality/solution.sql) · [PySpark](medium/validate-data-quality/solution_pyspark.py) | 2026-12-22 |
