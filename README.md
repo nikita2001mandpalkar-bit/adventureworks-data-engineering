@@ -6,10 +6,11 @@ Azure Data Engineering pipeline practice
 
 Accepted solutions from [leetdata.ai](https://leetdata.ai), the data engineering practice platform, synced automatically by LeetData Sync.
 
-**32 problems solved** · Easy 27 · Medium 4 · Hard 1
+**33 problems solved** · Easy 27 · Medium 5 · Hard 1
 
 | Problem | Difficulty | Solutions | Solved |
 |---|---|---|---|
+| [Fill Null Values](medium/fill-null-values) | Medium | [SQL](medium/fill-null-values/solution.sql) | 2026-12-22 |
 | [Handle Missing Data](medium/handle-missing-data) | Medium | [SQL](medium/handle-missing-data/solution.sql) · [pandas](medium/handle-missing-data/solution_pandas.py) · [PySpark](medium/handle-missing-data/solution_pyspark.py) | 2026-12-22 |
 | [Event Duration](medium/event-duration) | Medium | [SQL](medium/event-duration/solution.sql) · [pandas](medium/event-duration/solution_pandas.py) | 2026-12-17 |
 | [Weekly Engagement Tiers](easy/weekly-engagement-tiers) | Easy | [SQL](easy/weekly-engagement-tiers/solution.sql) · [pandas](easy/weekly-engagement-tiers/solution_pandas.py) · [PySpark](easy/weekly-engagement-tiers/solution_pyspark.py) | 2026-12-14 |
