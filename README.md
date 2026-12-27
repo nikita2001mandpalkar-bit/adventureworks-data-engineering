@@ -6,10 +6,11 @@ Azure Data Engineering pipeline practice
 
 Accepted solutions from [leetdata.ai](https://leetdata.ai), the data engineering practice platform, synced automatically by LeetData Sync.
 
-**43 problems solved** · Easy 33 · Medium 9 · Hard 1
+**44 problems solved** · Easy 33 · Medium 10 · Hard 1
 
 | Problem | Difficulty | Solutions | Solved |
 |---|---|---|---|
+| [Trim Whitespace](medium/trim-whitespace) | Medium | [SQL](medium/trim-whitespace/solution.sql) | 2026-12-27 |
 | [Slugify Article Titles](easy/slugify-titles) | Easy | [SQL](easy/slugify-titles/solution.sql) | 2026-12-22 |
 | [Clamp Percent Scores](easy/clamp-percent-scores) | Easy | [SQL](easy/clamp-percent-scores/solution.sql) · [PySpark](easy/clamp-percent-scores/solution_pyspark.py) | 2026-12-22 |
 | [Coalesce Fallback Chain](easy/coalesce-fallback-chain) | Easy | [SQL](easy/coalesce-fallback-chain/solution.sql) · [PySpark](easy/coalesce-fallback-chain/solution_pyspark.py) | 2026-12-22 |
