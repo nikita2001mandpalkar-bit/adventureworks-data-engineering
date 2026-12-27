@@ -10,7 +10,7 @@ Accepted solutions from [leetdata.ai](https://leetdata.ai), the data engineering
 
 | Problem | Difficulty | Solutions | Solved |
 |---|---|---|---|
-| [Type Casting](medium/type-casting) | Medium | [SQL](medium/type-casting/solution.sql) | 2026-12-27 |
+| [Type Casting](medium/type-casting) | Medium | [SQL](medium/type-casting/solution.sql) · [PySpark](medium/type-casting/solution_pyspark.py) | 2026-12-27 |
 | [Trim Whitespace](medium/trim-whitespace) | Medium | [SQL](medium/trim-whitespace/solution.sql) · [pandas](medium/trim-whitespace/solution_pandas.py) · [PySpark](medium/trim-whitespace/solution_pyspark.py) | 2026-12-27 |
 | [Slugify Article Titles](easy/slugify-titles) | Easy | [SQL](easy/slugify-titles/solution.sql) | 2026-12-22 |
 | [Clamp Percent Scores](easy/clamp-percent-scores) | Easy | [SQL](easy/clamp-percent-scores/solution.sql) · [PySpark](easy/clamp-percent-scores/solution_pyspark.py) | 2026-12-22 |
